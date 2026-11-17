@@ -7,7 +7,8 @@
 header {
   padding: 1rem;
   background-color: #c7d2e2;
-  text-align: left
+  text-align: left;
+  list-style: none;
 }
 .table-container {
     overflow-x: auto;
