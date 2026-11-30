@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fieldwork Dashboard</title>
+  <link href="styles.css" rel="stylesheet">
+</head>
+<body>
+  <div class="dashboard" id="overview">
+    <header class="top-bar">
+      <h1>Fieldwork</h1>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#team">Team</a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="content-wrapper">
+      <aside class="sidebar">
+        <nav aria-labelledby="workspace-heading">
+          <h2 id="workspace-heading">Workspace</h2>
+          <ul>
+            <li><a href="#tasks">Open tasks</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#calendar">Calendar</a></li>
+            <li><a href="#milestone">Milestone</a></li>
+          </ul>
+        </nav>
+      </aside>
+      <main class="main-content">
+        <h2>Workspace overview</h2>
+        <div class="card-container">
+          <div class="card" id="projects">
+            <h3>Active projects</h3>
+            <p class="card-value">08</p>
+            <p class="card-detail">Three projects have milestones this week.</p>
+          </div>
+          <div class="card" id="tasks">
+            <h3>Open tasks</h3>
+            <p class="card-value">24</p>
+            <p class="card-detail">Six tasks are due by Friday.</p>
+          </div>
+          <div class="card" id="reviews">
+            <h3>Awaiting review</h3>
+            <p class="card-value">05</p>
+            <p class="card-detail">Two design drafts are ready for feedback.</p>
+          </div>
+          <div class="card" id="calendar">
+            <h3>Upcoming meetings</h3>
+            <p class="card-value">03</p>
+            <p class="card-detail">Next up is the Monday planning session.</p>
+          </div>
+          <div class="card" id="team">
+            <h3>Team members</h3>
+            <p class="card-value">12</p>
+            <p class="card-detail">Four teams are contributing this month.</p>
+          </div>
+          <div class="card special-card" id="milestone">
+            <h3>Next milestone</h3>
+            <p class="card-value">Dec 04</p>
+            <p class="card-detail">Website redesign handoff.</p>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+</body>
+</html>

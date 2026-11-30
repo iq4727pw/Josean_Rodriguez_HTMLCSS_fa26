@@ -1,0 +1,150 @@
+:root {
+  font-family: system-ui, sans-serif;
+  color: #173b32;
+  background: #f3f5ef;
+}
+* {
+  box-sizing: border-box;
+}
+header{
+    justify-content: space-between;
+    align-items: center;
+}
+.content-wrapper {
+    flex-wrap: wrap;
+}
+body {
+  margin: 0;
+}
+a {
+  color: inherit;
+  text-underline-offset: 0.25em;
+}
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+.dashboard {
+  max-width: 90rem;
+  margin-inline: auto;
+}
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  padding: 1rem clamp(1.25rem, 4vw, 3rem);
+  background: #173b32;
+  color: #fff;
+}
+.top-bar h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+.top-bar ul,
+.sidebar ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.top-bar ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+.content-wrapper {
+  display: flex;
+  min-height: calc(100vh - 4rem);
+}
+.sidebar {
+  flex: 0 0 12rem;
+  padding: 2rem 1.25rem;
+  background: #e4ebe0;
+}
+.sidebar h2 {
+  margin: 0 0 1rem;
+  font-size: 1rem;
+}
+.sidebar li + li {
+  margin-top: 0.85rem;
+}
+.main-content {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: clamp(1.5rem, 4vw, 3rem);
+}
+.main-content > h2 {
+  margin: 0 0 1.5rem;
+  font-size: clamp(1.75rem, 4vw, 2.75rem);
+  letter-spacing: -0.04em;
+}
+.card-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+.card {
+  flex: 1 1 300px;
+  min-width: 0;
+  min-height: 12rem;
+  padding: 1.35rem;
+  border: 1px solid #d7e0d5;
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 3px 10px rgb(23 59 50 / 8%);
+  transition: transform 220ms ease, box-shadow 220ms ease;
+}
+.card:hover {
+  transform: scale(1.05) translateY(-5px);
+  box-shadow: 0 14px 30px rgb(23 59 50 / 20%);
+}
+.card h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+.card-value {
+  margin: 0.35rem 0;
+  font-size: 2.4rem;
+  font-weight: 750;
+}
+.card-detail {
+  margin: 0;
+  color: #405951;
+  line-height: 1.5;
+}
+.special-card {
+  align-self: flex-end;
+  min-height: 0;
+  background: #e8f1c9;
+  border-color: #bed08d;
+}
+
+@media (max-width: 42rem) {
+  .content-wrapper {
+    flex-direction: column;
+  }
+  .sidebar {
+    flex: 0 0 auto;
+    padding: 1.25rem 1.5rem;
+  }
+  .sidebar ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+  }
+  .sidebar li + li {
+    margin-top: 0;
+  }
+  .card {
+    flex-basis: 100%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
+  .card:hover {
+    transform: none;
+  }
+}
