@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 500" fill="#172f2b"><circle cx="300" cy="268" r="222" fill="#ffd568"/>
+<ellipse cx="304" cy="462" rx="221" ry="15" opacity=".13"/>
+<g stroke="#172f2b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<g transform="rotate(-7 300 200)">
+<path fill="#fff9ed" d="M159 310Q150 263 170 199C167 48 432 48 430 199Q450 255 441 310Z"/>
+<path fill="#ce793f" stroke="none" d="M319 99Q413 104 427 192C420 255 308 245 324 181Q337 126 319 99"/>
+<path d="M223 112C168 78 65 217 126 249Q183 276 223 112M377 112C432 78 535 217 474 249Q417 276 377 112"/>
+<path fill="none" stroke-width="9" d="M221 194q16-24 32 0m94 0q16-24 32 0"/>
+<path fill="#fa8c86" d="M275 249v24a25 25 0 0 0 50 0v-24"/>
+<path fill="#fff9ed" d="M248 239q12 36 52 6q40 30 52-6"/>
+<path d="M300 242C227 197 373 197 300 242"/>
+<path fill="white" d="M220 112q-17-40 23-43c-3-47 69-57 78-11q43-6 39 30q29 0 21 31z"/>
+</g>
+<path fill="#70bfb5" d="M80 322Q100 458 191 458H409Q500 458 520 322Z"/>
+<path fill="white" d="M76 310q-22-52 29-51q20-42 66 0q60-19 69 36q25-33 57-2q35-35 65 0q12-47 60-33q45-52 70-3q55-2 36 53Z"/>
+<rect x="52" y="303" width="496" height="40" rx="20" fill="#a3e3d7"/>
+<path transform="translate(160 287)" fill="#fff9ed" d="M0 40C0-18 72-18 72 40Q72 67 48 58Q36 66 24 58Q0 67 0 40M24 58V43M48 58V43"/><path transform="translate(368 287)" fill="#fff9ed" d="M0 40C0-18 72-18 72 40Q72 67 48 58Q36 66 24 58Q0 67 0 40M24 58V43M48 58V43"/>
+<path fill="#fff9ed" d="M139 377q10 27 44 33"/>
+<circle cx="64" cy="190" r="21" fill="white" stroke-width="4"/><path d="M53.5 190q0 -9.450000000000001 10.5 -10.5" stroke="#70bfb5" stroke-width="3"/><circle cx="109" cy="111" r="12" fill="white" stroke-width="4"/><path d="M103 111q0 -5.4 6 -6" stroke="#70bfb5" stroke-width="3"/><circle cx="494" cy="75" r="26" fill="white" stroke-width="4"/><path d="M481 75q0 -11.700000000000001 13 -13" stroke="#70bfb5" stroke-width="3"/><circle cx="533" cy="215" r="14" fill="white" stroke-width="4"/><path d="M526 215q0 -6.3 7 -7" stroke="#70bfb5" stroke-width="3"/><circle cx="455" cy="29" r="8" fill="white" stroke-width="4"/><path d="M451 29q0 -3.6 4 -4" stroke="#70bfb5" stroke-width="3"/>
+</g></svg>
